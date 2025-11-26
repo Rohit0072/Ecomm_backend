@@ -1,0 +1,111 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page background */
+body {
+    background: #f2f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main container for the login page */
+.login_page, .form {
+    background: #ffffff;
+    padding: 30px 40px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Form elements */
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels for form fields */
+label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Input fields */
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    margin-bottom: 15px;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Focus state for inputs */
+input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+/* Submit button (Login) */
+button {
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #4a90e2;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #3578c7;
+}
+
+/* Link to Sign Up page */
+button a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+button a:hover {
+    color: #ffffffcc;
+}
+
+/* Style for the secondary button (Sign Up) */
+button + button {
+    margin-top: 10px;
+    background: #fff;
+    border: 1px solid #4a90e2;
+    color: #4a90e2;
+}
+
+button + button:hover {
+    background: #4a90e2;
+    color: white;
+}
+
+/* Add a margin to the 'Sign Up' button */
+button + button a {
+    color: #4a90e2;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+button + button a:hover {
+    color: #ffffffcc;
+}
